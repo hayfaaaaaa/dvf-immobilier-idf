@@ -70,6 +70,7 @@ Règles appliquées dans `02_clean.py` (les effectifs à chaque étape s'affiche
 - mutations à un seul bien (sinon le prix correspond à plusieurs biens) ;
 - suppression des lignes incomplètes ;
 - valeurs aberrantes écartées : prix entre 20 k€ et 5 M€, surface entre 9 et 400 m², 1 à 10 pièces, prix au m² entre 1 000 et 25 000 €.
+- Une version PySpark (mode local) du nettoyage est fournie dans `src/02_clean_spark.py`. Elle est validée contre la version pandas par `src/02b_compare_pandas_spark.py` : même nombre de ventes (514 828), mêmes totaux, même prix au m² médian. Résultat dans `reports/comparaison_pandas_spark.txt`.
 
 ## Résultats
 
