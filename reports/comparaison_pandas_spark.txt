@@ -1,0 +1,13 @@
+OK   nombre de lignes                           pandas =         514 828.00 | Spark =         514 828.00
+OK   ventes uniques (id_mutation)               pandas =         514 828.00 | Spark =         514 828.00
+OK   ventes présentes dans un seul des deux fichiers : 0
+OK   somme de valeur_fonciere                   pandas = 197 930 997 647.39 | Spark = 197 930 997 647.39
+OK   somme de surface_reelle_bati               pandas =      35 785 838.00 | Spark =      35 785 838.00
+OK   somme de surface_terrain                   pandas =      77 099 324.00 | Spark =      77 099 324.00
+OK   prix_m2 médian                             pandas =           4 791.67 | Spark =           4 791.67
+OK   ventes en 2022                             pandas =         158 778.00 | Spark =         158 778.00
+OK   ventes en 2023                             pandas =         121 151.00 | Spark =         121 151.00
+OK   ventes en 2024                             pandas =         107 499.00 | Spark =         107 499.00
+OK   ventes en 2025                             pandas =         127 400.00 | Spark =         127 400.00
+
+RÉSULTAT : les deux versions donnent le même jeu de données.
